@@ -4,7 +4,7 @@ https://shiyeli.github.io/
 
 12 组作品，共 130 张照片。纯静态 HTML / CSS / JavaScript，由 GitHub Pages 发布仓库根目录，`.nojekyll` 禁用 Jekyll。
 
-原作品页地址保留跳转，旧版可通过 Git 历史恢复（替换前提交：`6b88ef5ad89b22f23cf1170882f7b4871215199e`）。
+原作品页地址保留跳转，旧版已完整保留在 `/past/` 目录（https://shiyeli.github.io/past/ ，对应替换前提交：`6b88ef5ad89b22f23cf1170882f7b4871215199e`）。
 
 ## 本地预览
 
